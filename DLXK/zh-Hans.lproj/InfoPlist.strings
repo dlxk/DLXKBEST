@@ -1,0 +1,10 @@
+/* 
+  InfoPlist.strings
+  DLXK
+
+  Created by dlxk on 2021/5/20.
+  
+*/
+
+"CFBundleDisplayName" = "读乐星空"; 
+"UILaunchStoryboardName" = "Launch Screen_Jian";

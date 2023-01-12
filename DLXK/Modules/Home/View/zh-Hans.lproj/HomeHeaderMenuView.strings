@@ -1,0 +1,15 @@
+
+/* Class = "UILabel"; text = "分类"; ObjectID = "5ja-Yg-C1c"; */
+"5ja-Yg-C1c.text" = "分类";
+
+/* Class = "UILabel"; text = "免费"; ObjectID = "DFA-nT-cyE"; */
+"DFA-nT-cyE.text" = "免费";
+
+/* Class = "UILabel"; text = "推荐"; ObjectID = "PNg-Fp-y9t"; */
+"PNg-Fp-y9t.text" = "推荐";
+
+/* Class = "UILabel"; text = "完结"; ObjectID = "R2K-cq-cqp"; */
+"R2K-cq-cqp.text" = "完结";
+
+/* Class = "UILabel"; text = "排行"; ObjectID = "xdm-W6-wL2"; */
+"xdm-W6-wL2.text" = "排行";

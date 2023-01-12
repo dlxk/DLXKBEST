@@ -1,0 +1,48 @@
+
+/* Class = "UILabel"; text = "中国大陆"; ObjectID = "0Sd-9R-UBX"; */
+"0Sd-9R-UBX.text" = "中国大陆";
+
+/* Class = "UIButton"; normalTitle = "已有账号？登录"; ObjectID = "5gl-RC-4Nd"; */
+"5gl-RC-4Nd.normalTitle" = "已有账号？登录";
+
+/* Class = "UITextField"; placeholder = "请填写验证码"; ObjectID = "8FN-Rk-r9P"; */
+"8FN-Rk-r9P.placeholder" = "请填写验证码";
+
+/* Class = "UILabel"; text = "欢迎来到读乐星空～"; ObjectID = "Acd-2g-A8i"; */
+"Acd-2g-A8i.text" = "欢迎来到读乐星空～";
+
+/* Class = "UIButton"; normalTitle = "发送验证码"; ObjectID = "EVX-XZ-Fjo"; */
+"EVX-XZ-Fjo.normalTitle" = "发送验证码";
+
+/* Class = "UILabel"; text = "已阅读并同意读乐星空的"; ObjectID = "H3Q-on-Vah"; */
+"H3Q-on-Vah.text" = "已阅读并同意读乐星空的";
+
+/* Class = "UILabel"; text = "其他方式登录"; ObjectID = "I6p-4k-gYR"; */
+"I6p-4k-gYR.text" = "快捷登录";
+
+/* Class = "UIButton"; normalTitle = "《用户协议》"; ObjectID = "On3-Wg-qK4"; */
+"On3-Wg-qK4.normalTitle" = "《用户协议》";
+
+/* Class = "UILabel"; text = "和"; ObjectID = "P30-ht-daQ"; */
+"P30-ht-daQ.text" = "和";
+
+/* Class = "UILabel"; text = "地区"; ObjectID = "UZZ-ca-9yt"; */
+"UZZ-ca-9yt.text" = "地区";
+
+/* Class = "UILabel"; text = "您好，"; ObjectID = "bc8-Ws-5AB"; */
+"bc8-Ws-5AB.text" = "您好，";
+
+/* Class = "UITextField"; placeholder = "请输入手机号"; ObjectID = "cfp-Kf-hCA"; */
+"cfp-Kf-hCA.placeholder" = "请输入手机号";
+
+/* Class = "UIButton"; normalTitle = "《隐私政策》"; ObjectID = "fdG-WD-OTX"; */
+"fdG-WD-OTX.normalTitle" = "《隐私政策》";
+
+/* Class = "UIButton"; normalTitle = "收不到短信？试试语音验证码"; ObjectID = "nJq-Az-fUs"; */
+"nJq-Az-fUs.normalTitle" = "收不到短信？试试语音验证码";
+
+/* Class = "UIButton"; normalTitle = "验证码登录"; ObjectID = "r2J-9v-O4J"; */
+"r2J-9v-O4J.normalTitle" = "验证码登录";
+
+/* Class = "UILabel"; text = "+86"; ObjectID = "uvz-di-kkX"; */
+"uvz-di-kkX.text" = "+86";

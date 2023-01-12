@@ -1,0 +1,54 @@
+
+/* Class = "UITextField"; placeholder = "请设置密码（不少于6位）"; ObjectID = "1R8-PJ-CXJ"; */
+"1R8-PJ-CXJ.placeholder" = "請設置密碼（不少於6位）";
+
+/* Class = "UILabel"; text = "验证码"; ObjectID = "1fn-9t-B2E"; */
+"1fn-9t-B2E.text" = "驗證碼";
+
+/* Class = "UILabel"; text = "邮箱"; ObjectID = "2lY-vA-xh3"; */
+"2lY-vA-xh3.text" = "電子郵件";
+
+/* Class = "UILabel"; text = "已阅读并同意读乐星空的"; ObjectID = "7JH-lC-knV"; */
+"7JH-lC-knV.text" = "已閱讀並同意讀樂星空的";
+
+/* Class = "UITextField"; placeholder = "請設置您的暱稱，不少於2個字符"; ObjectID = "7bX-6v-3Av"; */
+"7bX-6v-3Av.placeholder" = "請設置您的暱稱，不少於2個字符";
+
+/* Class = "UIButton"; normalTitle = "《用戶協議》"; ObjectID = "Fin-T3-gPk"; */
+"Fin-T3-gPk.normalTitle" = "《用戶協議》";
+
+/* Class = "UITextField"; placeholder = "請輸入郵箱"; ObjectID = "HWj-Is-3TP"; */
+"HWj-Is-3TP.placeholder" = "電子郵件地址";
+
+/* Class = "UIButton"; normalTitle = "手機號註冊"; ObjectID = "NXj-vu-s9N"; */
+"NXj-vu-s9N.normalTitle" = "手機號註冊";
+
+/* Class = "UIButton"; normalTitle = "《隱私政策》"; ObjectID = "S0F-WE-D8K"; */
+"S0F-WE-D8K.normalTitle" = "《隱私政策》";
+
+/* Class = "UILabel"; text = "暱稱"; ObjectID = "f3c-d3-QDz"; */
+"f3c-d3-QDz.text" = "暱稱";
+
+/* Class = "UIButton"; normalTitle = "發送驗證碼"; ObjectID = "fnW-ZU-RQc"; */
+"fnW-ZU-RQc.normalTitle" = "發送驗證碼";
+
+/* Class = "UIButton"; normalTitle = "有賬號去登入"; ObjectID = "jYh-iT-pNa"; */
+"jYh-iT-pNa.normalTitle" = "有賬號去登入";
+
+/* Class = "UILabel"; text = "密碼"; ObjectID = "mmP-XG-rdX"; */
+"mmP-XG-rdX.text" = "密碼";
+
+/* Class = "UITextField"; placeholder = "請填寫驗證碼"; ObjectID = "nN2-HF-bBZ"; */
+"nN2-HF-bBZ.placeholder" = "請填寫驗證碼";
+
+/* Class = "UILabel"; text = "歡迎來到讀樂星空～"; ObjectID = "oyW-c1-ZaA"; */
+"oyW-c1-ZaA.text" = "歡迎來到讀樂星空～";
+
+/* Class = "UIButton"; normalTitle = "註冊"; ObjectID = "sXo-On-xMe"; */
+"sXo-On-xMe.normalTitle" = "註冊";
+
+/* Class = "UILabel"; text = "您好，"; ObjectID = "tiE-ib-8sB"; */
+"tiE-ib-8sB.text" = "您好，";
+
+/* Class = "UILabel"; text = "和"; ObjectID = "x7w-NI-abV"; */
+"x7w-NI-abV.text" = "和";

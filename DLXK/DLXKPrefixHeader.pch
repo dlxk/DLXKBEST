@@ -1,0 +1,325 @@
+//
+//  DLXKPrefixHeader.pch
+//  DLXK
+//
+//  Created by dlxk on 2021/5/20.
+//
+
+#ifndef DLXKPrefixHeader_pch
+#define DLXKPrefixHeader_pch
+
+#endif
+
+#ifdef __OBJC__
+//第三方
+#define MAS_SHORTHAND
+#define MAS_SHORTHAND_GLOBALS
+
+#ifdef DEBUG
+#define NSLog(...) NSLog(__VA_ARGS__)
+#else
+#define NSLog(...)
+#endif
+
+#ifndef weakify
+#if DEBUG
+#if __has_feature(objc_arc)
+#define weakify(object) autoreleasepool{} __weak __typeof__(object) weak##_##object = object;
+#else
+#define weakify(object) autoreleasepool{} __block __typeof__(object) block##_##object = object;
+#endif
+#else
+#if __has_feature(objc_arc)
+#define weakify(object) try{} @finally{} {} __weak __typeof__(object) weak##_##object = object;
+#else
+#define weakify(object) try{} @finally{} {} __block __typeof__(object) block##_##object = object;
+#endif
+#endif
+#endif
+
+#ifndef strongify
+#if DEBUG
+#if __has_feature(objc_arc)
+#define strongify(object) autoreleasepool{} __typeof__(object) object = weak##_##object;
+#else
+#define strongify(object) autoreleasepool{} __typeof__(object) object = block##_##object;
+#endif
+#else
+#if __has_feature(objc_arc)
+#define strongify(object) try{} @finally{} __typeof__(object) object = weak##_##object;
+#else
+#define strongify(object) try{} @finally{} __typeof__(object) object = block##_##object;
+#endif
+#endif
+#endif
+
+// .h
+#define single_interface(class)  + (class *)shared##class;
+
+// .m
+// \ 代表下一行也属于宏
+// ## 是分隔符
+#define single_implementation(class) \
+static class *_instance; \
+\
++ (class *)shared##class \
+{ \
+if (_instance == nil) { \
+_instance = [[self alloc] init]; \
+} \
+return _instance; \
+} \
+\
++ (id)allocWithZone:(NSZone *)zone \
+{ \
+static dispatch_once_t onceToken; \
+dispatch_once(&onceToken, ^{ \
+_instance = [super allocWithZone:zone]; \
+}); \
+return _instance; \
+}
+
+// 根据r，g，b的混合生成的颜色
+#define RGBAColor(r, g, b, a) [UIColor colorWithRed:(r)/255.0 green:(g)/255.0 blue:(b)/255.0 alpha:a]
+#define HexStringColor(Str) [UIColor colorWithHexString:Str]
+// 根据十六进制生成的颜色 参数格式：0xffffff
+#define UIColorFromRGB(rgbValue) [UIColor colorWithRed:((float)((rgbValue & 0xFF0000) >> 16)) / 255.0 green:((float)((rgbValue & 0xFF00) >> 8)) / 255.0 blue:((float)(rgbValue & 0xFF)) / 255.0 alpha:1.0f]
+
+#define UIColorFromRGBALPHA(rgbValue,alphavalue) [UIColor colorWithRed:((float)((rgbValue & 0xFF0000) >> 16)) / 255.0 green:((float)((rgbValue & 0xFF00) >> 8)) / 255.0 blue:((float)(rgbValue & 0xFF)) / 255.0 alpha:alphavalue]
+
+
+#define XYYIS_IPHONE (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPhone)
+
+#define IS_IPHONE (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPhone)
+
+#define IS_PAD (UI_USER_INTERFACE_IDIOM()== UIUserInterfaceIdiomPad)
+
+#define kAppWindow          [UIApplication sharedApplication].delegate.window
+#define StatusBarHeight ([UIApplication sharedApplication].statusBarFrame.size.height)
+#define NavigationHeight  (StatusBarHeight + 44.f)
+#define kTabBarHeight     (CGFloat)(XYYISiPhoneX?(49+34):(49))
+
+
+#define screenWidth [UIScreen mainScreen].bounds.size.width
+#define screenHeight [UIScreen mainScreen].bounds.size.height
+#define  LL_ScreenWidth   [UIScreen mainScreen].bounds.size.width
+#define  LL_ScreenHeight  [UIScreen mainScreen].bounds.size.height
+#define  LL_ScaleWidth(width) ((width)*(LL_ScreenWidth/414.f))
+#define  LL_ScaleHeight(height) ((height)*(LL_ScreenHeight/896.f))
+
+#define  LL_Scale375Width(width) ((width)*(LL_ScreenWidth/375.f))
+
+#define  LL_StatusBarAndNavigationBarHeight  (XYYISiPhoneX ? 88.f : 64.f)
+#define  LL_TabbarSafeBottomMargin         (XYYISiPhoneX ? 34.f : 0.f)
+#define  LL_StatusBarHeight      (XYYISiPhoneX ? 44.f : 20.f)
+
+#define XYYIS_IPHONE (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPhone)
+#define XYYISiPhoneX (StatusBarHeight != 20)
+#define SAFEAREABOTTOMHEIGHT (XYYISiPhoneX ? 34 : 0)    // iPhone X底部适配
+
+#define UserDefaults [NSUserDefaults standardUserDefaults]
+
+#define SEARCH_HISTORY_CACHE_PATH [[NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) lastObject] stringByAppendingPathComponent:@"Searchhistories.plist"]
+
+// NSlocalizeString 第一个参数是内容,根据第一个参数去对应语言的文件中取对应的字符串，第二个参数将会转化为字符串文件里的注释，可以传nil，也可以传空字符串@""。
+#define NSLocalizedStringForKey(key, comment) [[NSBundle mainBundle] localizedStringForKey:(key) value:@"" table:nil]
+
+#define Localized(key, comment) [[NSBundle mainBundle] localizedStringForKey:(key) value:@"" table:nil]
+
+//#define Localized(key)  [[NSBundle bundleWithPath:[[NSBundle mainBundle] pathForResource:[NSString stringWithFormat:@"%@",[[NSUserDefaults standardUserDefaults] objectForKey:@"appLanguage"]] ofType:@"lproj"]] localizedStringForKey:(key) value:nil table:@"Localizable"]
+
+/// 字符串类型字段Getter方法(使Valid-使用空字符串填充默认值)
+#define GetterValidString(propertyName) GetterValidStringWithDefaultValue(propertyName, @"")
+/// 字符串类型字段Getter方法(使Valid-使用defaultValue填充默认值)
+#define GetterValidStringWithDefaultValue(propertyName, defaultValue) \
+- (NSString *)propertyName {if (!_##propertyName || [_##propertyName isKindOfClass:[NSNull class]]) {_##propertyName = defaultValue;} else if (![_##propertyName isKindOfClass:[NSString class]]) {_##propertyName = defaultValue;} else if ([_##propertyName length] == 0) {_##propertyName = defaultValue;}return _##propertyName;}
+
+#define kBgColor UIColorFromRGB(0xF6F6F6)
+#define kNavBgColor UIColorFromRGB(0xffffff)
+#define AppMainColor UIColorFromRGB(0xFF544C)
+
+#define RGB(R, G, B)    [UIColor colorWithRed:R/255.0 green:G/255.0 blue:B/255.0 alpha:1.0]
+#define TopSpacing ((AppDelegate.getStatusHeight > 20) ? (44.0f) : 0)
+#define BottomSpacing 20.0f//56.0f
+#define LeftSpacing 20.0f
+#define RightSpacing  20.0f
+#define DELAYEXECUTE(delayTime,func) (dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delayTime * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{func;}))
+#define DistanceFromTopGuiden(view) (view.frame.origin.y + view.frame.size.height)
+#define DistanceFromLeftGuiden(view) (view.frame.origin.x + view.frame.size.width)
+#define ViewOrigin(view)   (view.frame.origin)
+#define ViewSize(view)  (view.frame.size)
+#define ScreenSize [UIScreen mainScreen].bounds.size
+
+//Test @"5000546" Release @"5227803"
+#define BytedanceAppID @"5227803"
+//@"945113159" @"900546910"  ReleaseBig@"947736918" Scroll@"947736317"
+#define BytedanceBigSlotID @"947736918"
+#define BytedanceScrollSlotID @"947736317"
+
+#import "NavigationViewController.h"
+#import "TabBarViewController.h"
+#import "DLTableBaseViewController.h"
+
+#import <MJExtension/MJExtension.h>
+#import <MJRefresh/MJRefresh.h>
+#import <Masonry.h>
+#import "RefreshHeader.h"
+#import "RefreshFooter.h"
+#import "HttpTools.h"
+#import "SystemInfo.h"
+
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+#import <CoreText/CoreText.h>
+#import <ATAuthSDK/ATAuthSDK.h>
+
+#import "UIView+Extension.h"
+
+#import "MBProgressHUD+Extension.h"
+#import "NSString+Extension.h"
+#import "UIImageView+Extension.h"
+#import "UIViewController+Extension.h"
+#import "UIImage+Extension.h"
+#import "UIColor+ToImage.h"
+#import "NSBundle+Extension.h"
+#import "UIColor+HEX.h"
+#import "NSString+ANTransform.h"
+#import "QDHScanImage.h"
+#import "UIImageView+WebCache.h"
+#import "UIView+RoundedCorners.h"
+
+#import "BaseModel.h"
+#import "BookListModel.h"
+#import "BookChapterListModel.h"
+#import "UserModel.h"
+
+#define kGuidesShowKey @"guidesShowed"
+#define kTokenKey @"token"
+#define kPushToken @"PushToken"
+#define kUserInfoKey @"userinfo"
+#define kAccountKey @"account"
+//LastLoginType 0 不记录 1 Facebook 2 qq 3 wx 4 apple
+#define kLastLoginType @"LastLoginType"
+#define KBookArchive @"BookArchive"
+#define KAVAudioSessionStyle @"KAVAudioSessionStyle"
+#define kBookCaseShowStyle @"BookCaseShowStyle"
+
+#define LSYNoteNotification @"LSYNoteNotification"
+#define LSYThemeNotification @"LSYThemeNotification"
+#define LSYEditingNotification @"LSYEditingNotification"
+#define LSYEndEditNotification @"LSYEndEditNotification"
+
+//#define MinFontSize 11.0f
+//#define MaxFontSize 200.0f
+
+#define getToken [[NSUserDefaults standardUserDefaults] objectForKey:@"token"]
+
+#define getChatBgImgPath [[NSUserDefaults standardUserDefaults] objectForKey:@"ChatBgImgPath"]
+
+#define kAppLogChapterArr @"kAppLogChapterArr"
+
+#define kFont(font) (IS_PAD ? [UIFont fontWithName:Localized(@"RegularFontName", nil) size:font] : [UIFont fontWithName:Localized(@"RegularFontName", nil) size:font*LL_ScreenWidth/414.0])
+#define BoldFont(font) (IS_PAD ? [UIFont fontWithName:Localized(@"MediumFontName", nil) size:font] : [UIFont fontWithName:Localized(@"MediumFontName", nil) size:font*LL_ScreenWidth/414.0])
+#define SemiboldFont(font) (IS_PAD ? [UIFont fontWithName:Localized(@"SemiboldFontName", nil) size:font] : [UIFont fontWithName:Localized(@"SemiboldFontName", nil) size:font*LL_ScreenWidth/414.0])
+
+//首页轮播图
+#define kAppHomeBannerData @"kAppHomeBannerData"
+//首页公告
+#define kAppHomeAnnouncementData @"kAppHomeAnnouncementData"
+//首页好书推荐
+#define kAppHomeHSTJData @"kAppHomeHSTJData"
+//首页经典完结
+#define kAppHomeJDWJData @"kAppHomeJDWJData"
+//首页最新上架
+#define kAppHomeZXSJData @"kAppHomeZXSJData"
+//首页推荐排行
+#define kAppHomeTJPHData @"kAppHomeTJPHData"
+//首页新书速递
+#define kAppHomeXSSDData @"kAppHomeXSSDData"
+//首页分类推荐
+#define kAppHomeFLTJData @"kAppHomeFLTJData"
+//首页热门标签
+#define kAppHomeRMBQData @"kAppHomeRMBQData"
+//首页好评佳作
+#define kAppHomeHPJZData @"kAppHomeHPJZData"
+//首页猜你喜欢
+#define kAppHomeCNXHData @"kAppHomeCNXHData"
+//首页全部数据合集
+#define kAppHomeALLData @"kAppHomeALLData"
+
+//阅读设置
+#define kAppReadConfigData @"kAppReadConfigData"
+//每日阅读判断是不是今天
+#define kAppDailyReadTimeData @"kAppDailyReadTimeData"
+//每日阅读时长
+#define kAppDailyReadTimeNumber @"kAppDailyReadTimeNumber"
+//每日阅读时长字典
+#define kAppDailyReadTimeNumDic @"kAppDailyReadTimeNumDic"
+//每日阅读时长
+#define kAppDailyReadLastTime @"kAppDailyReadLastTime"
+
+//每日阅读时长
+#define kAppADVideoTime @"kAppADVideoTime"
+
+//日志字典
+#define kAppLogDic @"kAppLogDic"
+//订单字典
+#define kAppStoreRechargeDic @"kAppStoreRechargeDic"
+
+//听书TTSPer
+#define kAppListenTTSPer @"kAppListenTTSPer"
+
+//听书下载TTSPer
+#define kAppListenDownloadArr @"kAppListenDownloadArr"
+
+//批量订阅下载
+#define kAppPLDYDownloadArr @"kAppPLDYDownloadArr"
+/*********************************通知相关************************************/
+#define kNotificationCenter [NSNotificationCenter defaultCenter]
+#define kUserDefaults       [NSUserDefaults standardUserDefaults]
+
+#define GKWYMUSIC_USERDEFAULTSKEY_NETWORKSTATE  @"networkState"     // 网络状态
+#define GKWYMUSIC_USERDEFAULTSKEY_PLAYSTYLE     @"playStyle"        // 播放类型
+#define GKWYMUSIC_USERDEFAULTSKEY_LASTPLAYID    @"lastPlayId"       // 上一次播放id
+#define GKWYMUSIC_USERDEFAULTSKEY_PLAYINFO      @"playInfo"         // 播放信息
+
+#define GKWYMUSIC_NETWORKCHANGENOTIFICATION     @"NetworkChangeNotification"   // 网络状态改变
+#define GKWYMUSIC_PLAYSTATECHANGENOTIFICATION   @"playStateChangeNotification" // 播放状态改变
+#define GKWYMUSIC_LOVEMUSICNOTIFICATION         @"loveMusicNotification"       // 喜欢音乐
+#define GKWYMUSIC_PLAYMUSICCHANGENOTIFICATION   @"playMusicCHangeNotification" // 播放数据改变
+
+#import "GKWYMusicTool.h"
+#import "GKAudioPlayer.h"
+#import "GKDownloadManager.h"
+#import "ListenBookMainViewController.h"
+
+//翻页类型
+typedef NS_ENUM(NSInteger,ZYHPageType) {
+    ZYHNoneTypePage,//无效果
+    ZYHRealTypePage,//仿真效果
+    ZYHSliderPage,//左右滑动效果
+    ZYHScrollPage,//上下滚动效果
+    ZYHCoverPage,//覆盖动效果
+};
+//主题
+typedef NS_ENUM(NSInteger,ZYHThemeType) {
+    ZYHWhiteTheme,
+    ZYHBrownTheme,
+    ZYHYellowTheme,
+    ZYHBlueTheme,
+    ZYHGreenTheme,
+    ZYHPurpleTheme,
+};
+//ZYHWhiteTheme,白色
+//ZYHBrownTheme,褐色
+//ZYHYellowTheme,黄色
+//ZYHBlueTheme,蓝色
+//ZYHGreenTheme,绿色
+//ZYHPurpleTheme,紫色
+
+#import "ZYHReadConfigManager.h"
+
+#define kATFormat  @"@%@ "
+#define kATRegular @"@(.*?)+ "
+#define kTopicRegular @"#(.*?)+#"
+#endif /* DLXKPrefixHeader_pch */

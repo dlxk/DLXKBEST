@@ -1,0 +1,480 @@
+/* 
+  Localizable.strings
+  DLXK
+
+  Created by dlxk on 2021/5/20.
+  
+*/
+
+// 请求域名
+requestDomain = "https://apicn.dlxk.com";
+RegularFontName = "PingFangSC-Regular";
+MediumFontName = "PingFangSC-Medium";
+SemiboldFontName = "PingFangSC-Semibold";
+DINCondensedFontName = "DINAlternate-Bold";
+
+// 引导页
+GuideBtnTitle = "立即进入";
+GuideAgreementTitle = "用户服务协议";
+GuideAgreementTips = "请勾选用户服务协议";
+
+// 登录
+loginPageTitle = "登录";
+loginSuccessTitle = "登录成功！";
+
+// 注册
+registerPageTitle = "注册";
+registerSuccessTitle = "注册成功";
+registerUserProtocolTitle = "用户服务协议";
+
+// 输入框检验
+phoneCheckNullTitle = "请输入手机号";
+smsCodeCheckNullTitle = "请填写验证码";
+passwordCheckNullTitle = "请设置密码";
+nicknameCheckNullTitle = "请设置昵称";
+passwordCheckLeastLengthTitle = "密码不能少于6位";
+nicknameCheckLeastLengthTitle = "昵称不能少于2位";
+
+// 提示
+smsCodeHasSendTitle = "验证码已发送";
+smsCodeSendAgainTitle = "发送验证码";
+
+// 忘记密码
+forgetPageTitle = "忘记密码";
+forgetPageTabLeftTitle = "验证码登录";
+forgetPageTabRightTitle = "找回密码";
+forgetPageTabRightTitle = "找回密码";
+forgetPageLoginTitle = "登入";
+forgetPagePasswordTitle = "找回密码";
+
+// 修改密码
+modifyPasswordPageTitle = "修改密码";
+modifyOldPasswordCheckNullTitle = "请输入旧的密码";
+modifyNewPasswordCheckNullTitle = "请输入新的密码";
+modifyConfirmPasswordCheckNullTitle = "请重复新的密码";
+modifyPasswordCheckDifferentTitle = "两次密码不一致";
+modifyPasswordSuccessTitle = "修改成功";
+
+// 首页
+tabbarShouYe = "首页";
+tabbarShuJia = "书架";
+tabbarXiaoXi = "消息";
+huoReTuiJian = "精选推荐";
+xinShuSuDi = "新书速递";
+wanJieJingXuan = "完结精选";
+tuiJianPaiHang = "推荐排行";
+caiNiXiHuan = "猜你喜欢";
+xianYanWen = "现言文";
+guYanWen = "古言文";
+danMeiWen = "纯爱文";
+
+// 搜索
+hotSearchTitle = "热门搜索";
+RecommendToYouTitle = "为你推荐";
+historySearchTitle = "搜索记录";
+historyClearTitle = " 清空";
+historyClearAltertTitle = "您要清除搜索记录么？";
+historyDefaultTitle = "输入作者，书名，关键词";
+
+// 分类页
+JingXuan = "精选";
+wanJie = "完结";
+paiHangBang = "排行榜";
+fenLei = "分类";
+quanBu = "全部";
+xianYan = "现言";
+guYan = "古言";
+danMei = "纯爱";
+qingxiaos = "轻小说";
+tongRen = "同人";
+lianZai = "连载";
+mianFei = "免费";
+fuFei = "付费";
+zuiXin = "最新";
+zuiRe = "最热";
+paiHang = "排行";
+ziShu = "字数";
+riBang = "日榜";
+zhouBang = "周榜";
+zongBang = "总榜";
+
+// 书籍详情
+choicedTicketsTitle = "已选票数";
+recommendTicketsCountTitle = "推荐票余额%@张";
+recommendSuccessTitle = "推荐成功，感谢您的支持!";
+recommendTicketsNoEnoughTitle = "推荐票不足%@张";
+TJPNoEnoughTitle = "推荐票不足";
+extraIntegralTitle = "余额%@币";
+DashangTitle = "打赏";
+extraNoEnoughTitle = "余额不足去充值";
+giveGiftsZeroCheckTitle = "送出礼物数量不能为0";
+giveGiftsSuccessTitle = "送礼成功，感谢您的支持!";
+fansRankTitle = "粉丝榜";
+catalogsTitle = "目录";
+bookRemoveBookcase = "移除书架";
+bookJoinBookcase = "加入书架";
+bookJoinToBookshelfTitle = "已加入书架";
+bookLJYDTitle = "立即阅读";
+bookPLDYTitle = "批量订阅";
+bookRemoveFromBookshelfTitle = "已移除书架";
+booklistRemoveFromBookshelfTitle = "选中书籍已移除书架";
+moreSettingsTitle = "更多设置";
+pageTitle = "翻页";
+fontTitle = "字体";
+languageTitle = "语言";
+fontDefaultTitle = "默认";
+languageDefaultTitle = "跟随系统";
+languageHansTitle = "简体中文";
+languageHantTitle = "繁体中文";
+pageNoneTitle = "无";
+downloadTitle = "下载";
+BookDShouqi = "[收起]";
+BookDZhankai = "[展开]";
+
+// 粉丝榜
+wordsTitle = "万字";
+hotTitle = "热度";
+giveGiftsCountTitle = "%@+人送过礼";
+giftsTotalCostTitle = "共计%@星空币";
+giveGiftsCostTitle = "总计送出%@星空币";
+giveGiftsNumTitle = "送了%@件礼物";
+
+// 评论
+lookUpAllCommentsTitle = "查看全部评论";
+noCommentsTitle = "暂无评论~";
+allCommentsTitle = "全部评论";
+addCommentTitle = "写评论";
+addCommentSuccessTitle = "评论发送成功";
+AllCommentsManagementReview = "管理评论";
+AllCommentsExitManagement = "退出管理";
+
+// 评论详情
+commentDetailsTitle = "评论详情";
+commentDetailsReplyListTitle = "条";
+commentCountTitle = "条评论";
+commentDetailsReplyPlaceholderTitle = "请输入内容";
+commentDetailsComposeTitle = "发送";
+commentPinglunhuifu = "评论回复";
+commentHuifuPinglun = "回复 评论";
+
+// 书架
+bookshelfPiLiangGuanLi = "批量管理";
+bookshelfAnGengXinPaiXu = "按更新排序";
+bookshelfUnReadTitle = "未读";
+bookshelfHasReadTitle = "已读";
+bookshelfCloseTitle = "关闭";
+bookshelfSelectAllTitle = "全选";
+bookshelfSelectFanAllTitle = "取消全选";
+bookshelfwancheng = "完成";
+bookshelfshanchu = "删除";
+bookshelfshanAll = "删除全部";
+bookshelfshanNum = "删除%zd本";
+ReadingRecord = "浏览记录";
+ReadingRecordbianji = "编辑";
+ReadingRecordcancel = "取消";
+
+// 用户中心
+userCenterMyTitle = "个人信息";
+userCenterOtherTitle = "用户信息";
+userCenterSignTitle = "个性签名";
+userCenterDynamicMyTitle = "我的动态";
+userCenterDynamicOtherTitle = "TA的动态";
+userDynamicMyBookTitle = "我的作品";
+userDynamicOtherBookTitle = "TA的作品";
+userCenterMyWorkBlankTitle = "您暂无作品数据哦~";
+userCenterMyDynamicBlankTitle = "您暂无动态数据哦~";
+userCenterWorkBlankTitle = "暂无作品数据";
+userCenterDynamicBlankTitle = "暂无动态数据";
+songleTitle = "送了";
+fensiTitle = "粉丝";
+
+// 关注
+followTitle = "关注";
+
+// 修改资料
+dataUpdateTitle = "修改资料";
+avatarUpdateSuccessTitle = "头像已修改!";
+
+// 充值
+rechargeXingKongBiTitle = "星空币";
+rechargeUserProtocolTitle = "充值服务协议";
+
+// 账单记录
+orderRecordsTitle = "账单记录";
+orderPayRecordsTitle = "支出记录";
+orderIncomeRecordsTitle = "收入记录";
+orderRecordsZJHDTitle = "总计获得星空币";
+orderRecordsZJZCTitle = "总计支出星空币";
+
+// 礼物记录
+giftsRecordsTitle = "赠礼记录";
+giftsRecordsStatisticsTitle = "累计送出%@个礼物 ";
+giftsRecordsJZXKBTitle = "价值%@星空币";
+
+// 推荐票记录
+ticketsRecordsTitle = "推荐票记录";
+ticketsRecordsStatisticsTitle = "最近%@天累计投出%@票";
+
+// 设置
+settingsTitle = "设置";
+settingsAccountSecureTitle = "账户与安全";
+settingsReadPreferenceTitle = "阅读设置";
+settingsLanguageTitle = "语言设置";
+settingsLogoutTitle = "退出登录";
+settingsLogoutAlertTitle = "确定退出?";
+settingsLogoutDescTitle = "已退出登录";
+settingsLogoutConfirmTitle = "确定";
+
+// 修改密码
+modifyPasswordTitle = "修改密码";
+
+// 请求异常
+requestErrorTitle = "请求失败，请稍后重试";
+
+// 登录提示
+toLoginTipsTitle = "您还未登入，暂时无法进行操作";
+banQuanSuoYouTipsTitle = "版权所有·侵权必究";
+zhiZuoFaXingTipsTitle = "-本作品由读乐星空进行电子制作与发行-";
+leixingTitle = "类型";
+shangjiaTitle = "上架";
+bookJXYDTitle = "继续阅读";
+MLNumTitle = "目录 共";
+MLdaoxuTitle = "倒序";
+MLzhengxuTitle = "正序";
+PopTiptishiTitle = "提示";
+PopTipsuanlebaTitle = "算了吧";
+PopTipqudengluTitle = "去登入";
+PopTiptoupiaoTitle = "投票成功，感谢您的支持！";
+PopTipsongliTitle = "送礼成功，感谢您的支持！";
+PopTipzhebenshuyijinTitle = "这本书已经加入书架啦";
+PopTipquerenluTitle = "确认";
+bookBottomYETitle = "页";
+bookBottomRiJianTitle = "日间";
+bookBottomYeJianTitle = "夜间";
+bookBottomHuanCunTitle = "缓存";
+MyWoDeZhangHuTitle = "我的账户";
+MyTuiJPTitle = "推荐票";
+MyJiFenTitle = "积分";
+MyChongZhiTitle = "充值";
+
+MyQianDaoTitle = "每日签到";
+MyQianDaoLingJiangTitle = "签到领奖";
+MyMeiRiRenWuTitle = "我的任务";
+MyHaiShengDsXKBTitle = "还剩%@星空币";
+MyFuLiDuoDuoTitle = "福利多多";
+MyHuanCunZhengLiTitle = "缓存整理";
+MyLiWuJiLuTitle = "礼物记录";
+MyDengLuZhuCeTitle = "登录/注册";
+MyYiJingLianXuQianDaoTitle = "已经连续签到%@天";
+
+MyQianDaoChengGongTitle = "签到成功";
+MyDengJiTitle = "等级";
+MyChengHaoTitle = "称号";
+MyGuanYuWoMenTitle = "关于我们";
+AboutUsTitle = "版本信息:";
+AboutUsYinSiZhengCeTitle = "隐私政策";
+CacheSureDelTitle = "确认删除";
+CacheDelSuccessTitle = "删除成功";
+CacheDelFailTitle = "删除失败";
+MyBindMobileTitle = "绑定手机号";
+MeiRiHuDongJiangliTitle = "每日互动奖励";
+MeiRiYueDuJiangliTitle = "每日阅读奖励";
+XuYaoDengJiTitle = "需要等级大于等于%@级";
+RWJXZTitle = "进行中";
+RWLJLQTitle = "领奖励";
+RWYWCTitle = "已完成";
+RWQPLTitle = "去完成";
+RWJLLQCGTitle = "奖励领取成功";
+userCenterGHBGTitle = "更换背景";
+userCenterGHTXTitle = "更换头像";
+userCenterWFSYXJTitle = "无法使用相机";
+userCenterYXSYXJTitle = "请在iPhone的设置-隐私-相机中允许访问相机";
+MessageFGXXLLBTitle = "发个消息聊聊呗";
+MessageBWYDTitle = "标为已读";
+MessageDTTitle = "动态";
+MessageFaSongShiBaiTitle = "发送失败";
+PayXieYiTitle = "阅读并同意《充值服务协议》";
+PayDQYETitle = "余额";
+PayMyYETitle = "我的余额";
+PaySureCZTitle = "确认充值";
+BookLastSWYTitle = "书尾页";
+CommentCKGTitle = "查看共%ld条回复";
+BookDeTPTitle = "投票";
+ReadBenZhangPLTitle = "本章评论";
+ReadSetHJJTitle = "行间距";
+ReadSetSPSJTitle = "锁屏时间";
+ReadSetJFTTitle = "简繁体";
+ReadSetYCZZYHSTitle = "隐藏作者有话说";
+ReadSetSPCLTitle = "常亮";
+ReadBottomSYZTitle = "上一章";
+ReadBottomXYZTitle = "下一章";
+ReadTopPopZDDYTitle = "自动订阅";
+ReadTopPopZPXQTitle = "作品详情";
+ReadTopPopWDSJTitle = "我的书架";
+ReadTopPopTSZJTitle = "投诉章节";
+ChapterReviewsTitle = "章节评论";
+SureQXZDDYTitle = "您确定要取消自动订阅吗？";
+ReadTextZZYHSTitle = "作者有话说";
+
+ReadLastPageHeadWWDXTitle = "未完待续";
+ReadLastPageHeadYWJTitle = "已完结";
+ReadLastPageHeadQSJKKTitle = "快去书架看看其他好书吧~";
+ReadLastPageHeadJRSJTitle = "加入书架会更方便下次阅读哟~";
+ReadLastPageHeadQSJTitle = "去书架";
+LoginNewFirstTitle = "请先阅读并同意读乐星空的《用户协议》和《隐私政策》";
+LoginNoWeixinTitle = "请安装微信或者微信版本过低";
+
+SetTableJBXXTitle = "基本信息";
+SetTableTSTZTitle = "推送通知";
+MyLJDLTitle = "立即登录";
+MyDLHCXGDYDLQTitle = "登录后畅享更多阅读乐趣";
+MyChangYongViewTitle = "常用功能";
+MyQiTaViewTitle = "其他功能";
+MyWoDeDYTitle = "我的订阅";
+MyHelpZXTitle = "帮助与反馈";
+MyCWZZTitle = "成为作者";
+
+"您尚未授权“读乐星空”访问网络的权限，请前往设置开启网络授权" = "您尚未授权“读乐星空”访问网络的权限，请前往设置开启网络授权";
+"去设置" = "去设置";
+"未知网络" = "未知网络";
+"发布动态" = "发布动态";
+"发布" = "发布";
+"说点什么吧…" = "说点什么吧…";
+"选择图片数量达到上限" = "选择图片数量达到上限";
+"个性装扮" = "个性装扮";
+"订阅记录" = "订阅记录";
+"自动购买" = "自动购买";
+"隐私政策" = "隐私政策";
+"免费专区" = "免费专区";
+"经典完结" = "经典完结";
+"最新上架" = "最新上架";
+"会员免费" = "会员免费";
+"分类推荐" = "分类推荐";
+"热门标签" = "热门标签";
+"好评佳作" = "好评佳作";
+"更多会员权益" = "更多会员权益";
+"精选完结" = "精选完结";
+"精选新书" = "精选新书";
+"古言专场" = "古言专场";
+"现言专场" = "现言专场";
+"轻小说专场" = "轻小说专场";
+"全选" = "全选";
+"不使用订阅券" = "不使用订阅券";
+"会员专属特权" = "会员专属特权";
+"我的评论" = "我的评论";
+"未登录" = "点击登录";
+"查看明细" = "查看明细";
+"不使用储值加送" = "不使用储值加送";
+"充值加送优惠劵" = "充值加送优惠劵";
+"您还未解锁章节，暂时无法阅读" = "您还未解锁章节，暂时无法阅读";
+"余额不足" = "余额不足,请充值";
+"立即解锁" = "立即解锁";
+"去充值" = "去充值";
+
+"test ads" = "测试广告";
+"adsTitle" = "广告标题";
+"width" = "宽:";
+"height" = "高:";
+"StartLocation" = "  开始定位";
+"PermissionDenied" = "  没有权限";
+"coordinate" = "  经度:%f,纬度:%f";
+"LocationFailure" = "定位失败";
+"unknown" = "未知的展示类型";
+"drawTitle" = "第 【%lu】 页，[Draw]模拟视频标题";
+"drawDescription" = "沉浸式视频，超强体验，你值得拥有。";
+"testDescription" = "测试文案描述";
+"Download" = "立即下载";
+"loadCollectionView" = "加载Collection样式";
+"loadView" = "加载普通页面样式";
+"customBtn" = "自定义按钮";
+"nativeInterstitial" = "展示原生插屏";
+"showBanner" = "展示Banner";
+"showInterstitial" = "展示插屏";
+"showScrollBanner" = "展示轮播Banner";
+"splash" = "开屏";
+"customCloseBtn" = "自定义关闭按钮开屏";
+"SplashContainer" = "开屏 (切换控制器)";
+"Skip" = "跳过";
+"showFullScreenVideo" = "展示全屏视频";
+"showRewardVideo" = "展示激励视频";
+"LocationOn" = "开启定位";
+"getIDFA" = "获取IDFA";
+"clickDownload" = "点击下载";
+"call" = "拨打电话";
+"externalLink" = "外部拉起";
+"internalLink" = "内部拉起";
+"noClick" = "无点击";
+"customClick" = "自定义点击";
+"detail" = "查看详情 >";
+"downloadLinks" = "下载跳转";
+"URLLinks" = "URL跳转";
+"ShowPlayable" = "测试playable页面";
+"IsLandScape" = "是否横屏:";
+"Carousel" = "轮播:";
+"Vertical" = "竖屏";
+"Horizontal" = "横屏";
+"TapButton" = "点击左边按钮加载广告.";
+"AdLoading" = "加载中......";
+"AdLoaded" = "广告加载完成.";
+"AdloadedFail" = "广告加载失败.";
+"LoadedAd" = "加载广告";
+"ShowAd" = "展示广告";
+"IsEtOpen" = "ET开关";
+"ScanQRCode" = "扫描二维码设置地址";
+
+"收不到短信？试试" = "收不到短信？试试";
+"语音验证码" = "语音验证码";
+"红包广场" = "红包广场";
+"手气最佳等你领 >" = "手气最佳等你领 >";
+"阅读领福利 >" = "阅读领福利 >";
+"系统设置" = "系统设置";
+"上次登录" = "上次登录";
+"快捷登录" = "快捷登录";
+"先看看" = "先看看";
+"去登入" = "去登录";
+"本机号码一键登录" = "本机号码一键登录";
+"已有账号？登录" = "已有账号？登录";
+"《用户协议》" = "《用户协议》";
+"《隐私政策》" = "《隐私政策》";
+"未注册的手机号验证后自动创建账号" = "未注册的手机号验证后自动创建账号";
+"确定清除所有未读消息？" = "确定清除所有未读消息？";
+"私信" = "私信";
+"开启推送通知，及时查收消息" = "开启推送通知，及时查收消息";
+"开启" = "开启";
+"新增关注" = "新增关注";
+"推荐关注" = "推荐关注";
+"暑期畅读" = "暑期畅读";
+"永久免费阅读" = "永久免费阅读";
+"请输入邮箱/手机号" = "请输入邮箱/手机号";
+"请输入您的密码" = "请输入您的密码";
+"已加书架" = "已加书架";
+"请设置密码（不少于6位）" = "请设置密码（不少于6位）";
+"请设置您的昵称，不少于2个字符" = "请设置您的昵称，不少于2个字符";
+"请输入邮箱" = "请输入邮箱";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";
+"" = "";

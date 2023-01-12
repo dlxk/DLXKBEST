@@ -1,0 +1,66 @@
+
+/* Class = "UILabel"; text = "密碼"; ObjectID = "0JB-28-MJB"; */
+"0JB-28-MJB.text" = "密碼";
+
+/* Class = "UIButton"; normalTitle = "收不到短信？試試語音驗證碼"; ObjectID = "0oC-M0-igJ"; */
+"0oC-M0-igJ.normalTitle" = "收不到短信？試試語音驗證碼";
+
+/* Class = "UILabel"; text = "驗證碼"; ObjectID = "5cJ-sF-ffw"; */
+"5cJ-sF-ffw.text" = "驗證碼";
+
+/* Class = "UITextField"; placeholder = "請填寫驗證碼"; ObjectID = "5z2-kW-Ok2"; */
+"5z2-kW-Ok2.placeholder" = "請填寫驗證碼";
+
+/* Class = "UITextField"; placeholder = "請設置您的暱稱，不少於2個字符"; ObjectID = "7bx-0B-asa"; */
+"7bx-0B-asa.placeholder" = "請設置您的暱稱，不少於2個字符";
+
+/* Class = "UIButton"; normalTitle = "《用戶協議》"; ObjectID = "9Bw-jD-FRL"; */
+"9Bw-jD-FRL.normalTitle" = "《用戶協議》";
+
+/* Class = "UIButton"; normalTitle = "發送驗證碼"; ObjectID = "A3o-Wh-ayb"; */
+"A3o-Wh-ayb.normalTitle" = "發送驗證碼";
+
+/* Class = "UIButton"; normalTitle = "《隱私政策》"; ObjectID = "AXM-Fk-iwb"; */
+"AXM-Fk-iwb.normalTitle" = "《隱私政策》";
+
+/* Class = "UIButton"; normalTitle = "郵箱註冊"; ObjectID = "IEr-3F-FyY"; */
+"IEr-3F-FyY.normalTitle" = "電子郵件註冊";
+
+/* Class = "UILabel"; text = "已閱讀並同意讀樂星空的"; ObjectID = "Jpx-3b-z1J"; */
+"Jpx-3b-z1J.text" = "已閱讀並同意讀樂星空的";
+
+/* Class = "UIButton"; normalTitle = "註冊"; ObjectID = "KKs-va-FHc"; */
+"KKs-va-FHc.normalTitle" = "註冊";
+
+/* Class = "UILabel"; text = "賬號"; ObjectID = "Od3-b7-Iss"; */
+"Od3-b7-Iss.text" = "賬號";
+
+/* Class = "UILabel"; text = "歡迎來到讀樂星空～"; ObjectID = "SyD-Wt-sqx"; */
+"SyD-Wt-sqx.text" = "歡迎來到讀樂星空～";
+
+/* Class = "UILabel"; text = "您好，"; ObjectID = "a8n-pB-1dg"; */
+"a8n-pB-1dg.text" = "您好，";
+
+/* Class = "UITextField"; placeholder = "請設置密碼（不少於6位）"; ObjectID = "dGf-Nn-VlQ"; */
+"dGf-Nn-VlQ.placeholder" = "請設置密碼（不少於6位）";
+
+/* Class = "UILabel"; text = "和"; ObjectID = "eQS-U9-rcX"; */
+"eQS-U9-rcX.text" = "和";
+
+/* Class = "UILabel"; text = "地區"; ObjectID = "k3y-Cv-zZI"; */
+"k3y-Cv-zZI.text" = "地區";
+
+/* Class = "UIButton"; normalTitle = "有賬號去登錄"; ObjectID = "kol-8V-TT3"; */
+"kol-8V-TT3.normalTitle" = "有賬號去登入";
+
+/* Class = "UILabel"; text = "中國大陸"; ObjectID = "kyy-uy-929"; */
+"kyy-uy-929.text" = "中國大陸";
+
+/* Class = "UILabel"; text = "暱稱"; ObjectID = "lWT-dX-VlE"; */
+"lWT-dX-VlE.text" = "暱稱";
+
+/* Class = "UITextField"; placeholder = "請輸入手機號"; ObjectID = "r5P-yo-T7O"; */
+"r5P-yo-T7O.placeholder" = "請輸入手機號";
+
+/* Class = "UILabel"; text = "+86"; ObjectID = "xJW-vo-d9z"; */
+"xJW-vo-d9z.text" = "+86";

@@ -1,0 +1,36 @@
+
+/* Class = "UILabel"; text = "其他方式登录"; ObjectID = "95R-a0-cwk"; */
+"95R-a0-cwk.text" = "快捷登录";
+
+/* Class = "UILabel"; text = "已阅读并同意读乐星空的"; ObjectID = "DKC-IO-VcE"; */
+"DKC-IO-VcE.text" = "已阅读并同意读乐星空的";
+
+/* Class = "UIButton"; normalTitle = "忘记密码？"; ObjectID = "DlC-wy-pKs"; */
+"DlC-wy-pKs.normalTitle" = "忘记密码？";
+
+/* Class = "UILabel"; text = "欢迎来到读乐星空～"; ObjectID = "Fyz-Dt-iOh"; */
+"Fyz-Dt-iOh.text" = "欢迎来到读乐星空～";
+
+/* Class = "UIButton"; normalTitle = "《隐私政策》"; ObjectID = "Mji-G2-987"; */
+"Mji-G2-987.normalTitle" = "《隐私政策》";
+
+/* Class = "UILabel"; text = "和"; ObjectID = "RXD-3S-kac"; */
+"RXD-3S-kac.text" = "和";
+
+/* Class = "UITextField"; placeholder = "请输入邮箱/手机号"; ObjectID = "WBc-fB-A0C"; */
+"WBc-fB-A0C.placeholder" = "请输入邮箱/手机号";
+
+/* Class = "UIButton"; normalTitle = "验证码登录"; ObjectID = "k3V-sH-1Wq"; */
+"k3V-sH-1Wq.normalTitle" = "验证码登录";
+
+/* Class = "UITextField"; placeholder = "请输入您的密码"; ObjectID = "l3j-Hw-gcQ"; */
+"l3j-Hw-gcQ.placeholder" = "请输入您的密码";
+
+/* Class = "UILabel"; text = "您好，"; ObjectID = "og1-Ys-w3r"; */
+"og1-Ys-w3r.text" = "您好，";
+
+/* Class = "UIButton"; normalTitle = "登入"; ObjectID = "sDg-Nh-d0Y"; */
+"sDg-Nh-d0Y.normalTitle" = "登录";
+
+/* Class = "UIButton"; normalTitle = "《用户协议》"; ObjectID = "xeq-ao-bhT"; */
+"xeq-ao-bhT.normalTitle" = "《用户协议》";
